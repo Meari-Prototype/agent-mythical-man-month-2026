@@ -1,0 +1,28 @@
+# Claude Code 本地配置
+.claude/
+
+# Windows 系统文件
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# 临时文件
+*.tmp
+*~
+*.bak
+
+# PDF 原书文件（体积较大，不入库）
+*.pdf
+
+# 原书文本抽取（版权材料，仅本地作为改写参照）
+原书-中文.md
+原书-英文.md
+
+# 写作过程中的中间稿，含敏感信息
+P5_v6.md
+
+# Obsidian 本地配置
+.obsidian/
+
+# 清史前的旧 .git 备份
+.git.backup*/
