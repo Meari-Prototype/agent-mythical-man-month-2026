@@ -48,7 +48,9 @@ Fable 5 wrote the first draft of every chapter. The rough shape of taking Brooks
 
 Opus 4.7 stayed with me through the revision of these eighteen chapters. Inconsistencies, terminology drift, format unification, the intent behind every single edit — all of it was settled through discussion with it.
 
-One author holding a purpose, plus two agents — this book is itself one run of the argument it makes.
+Sonnet 5 did the English and Japanese translations — rewriting and proofreading chapter by chapter, carrying this argument over into two more languages.
+
+One author holding a purpose, plus multiple agents — this book is itself one run of the argument it makes.
 
 ## Not acknowledged
 
