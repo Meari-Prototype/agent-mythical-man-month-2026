@@ -40,7 +40,7 @@
 
 このリポジトリにはブルックスの原著本文は含まれていない。ここにある各章は原著の対応する章の書き直しであり、原著を読めばさらに多くの層が見えてくるはずである。ぜひ購入して読んでほしい。
 
-本書には[中国語版](agent-时代的人月神话/00-序.md)と[英語版](agent-时代的人月神话-en/00-preface.md)もあり、中国語版をまとめた[EPUB](agent-时代的人月神话.epub)も用意されている。
+本書には[中国語版](agent-时代的人月神话/00-序.md)と[英語版](agent-era-mythical-man-month/00-preface.md)もあり、中国語版をまとめた[EPUB](agent-时代的人月神话.epub)も用意されている。
 
 ## 謝辞
 
@@ -58,4 +58,4 @@ Opus 4.8は謝辞に含めない。それはharnessが注入する`<system-remin
 
 ## ライセンス
 
-本プロジェクトの本文（`agent-时代的人月神话/`、`agent-时代的人月神话-en/`、`agent時代の人月の神話/`の各ディレクトリ）は[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)のもとで公開されている。帰属表示、非営利、同一条件での共有を条件に、転載・翻訳・二次創作を許可する。
+本プロジェクトの本文（`agent-时代的人月神话/`、`agent-era-mythical-man-month/`、`agent時代の人月の神話/`の各ディレクトリ）は[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)のもとで公開されている。帰属表示、非営利、同一条件での共有を条件に、転載・翻訳・二次創作を許可する。

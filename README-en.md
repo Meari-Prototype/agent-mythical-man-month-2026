@@ -12,29 +12,29 @@ My answer is that all of them are, and nearly every one resurfaces in a new form
 
 ## Where to start
 
-Start with the [Preface](agent-时代的人月神话-en/00-preface.md), which lays down the vocabulary of agents and harnesses before moving into the main text. If you're short on time and only want to read the three sharpest chapters, they are [Chapter 2, The Mythical Man-Month](agent-时代的人月神话-en/02-the-mythical-man-month.md), [Chapter 10, The Documentary Hypothesis](agent-时代的人月神话-en/10-the-documentary-hypothesis.md), and [Chapter 16, No Silver Bullet](agent-时代的人月神话-en/16-no-silver-bullet.md).
+Start with the [Preface](agent-era-mythical-man-month/00-preface.md), which lays down the vocabulary of agents and harnesses before moving into the main text. If you're short on time and only want to read the three sharpest chapters, they are [Chapter 2, The Mythical Man-Month](agent-era-mythical-man-month/02-the-mythical-man-month.md), [Chapter 10, The Documentary Hypothesis](agent-era-mythical-man-month/10-the-documentary-hypothesis.md), and [Chapter 16, No Silver Bullet](agent-era-mythical-man-month/16-no-silver-bullet.md).
 
 ## Table of contents
 
-- [00 Preface](agent-时代的人月神话-en/00-preface.md)
-- [01 The Tar Pit](agent-时代的人月神话-en/01-the-tar-pit.md)
-- [02 The Mythical Man-Month](agent-时代的人月神话-en/02-the-mythical-man-month.md)
-- [03 The Surgical Team](agent-时代的人月神话-en/03-the-surgical-team.md)
-- [04 Aristocracy, Democracy, and System Design](agent-时代的人月神话-en/04-aristocracy-democracy-and-system-design.md)
-- [05 The Second-System Effect](agent-时代的人月神话-en/05-the-second-system-effect.md)
-- [06 Passing the Word](agent-时代的人月神话-en/06-passing-the-word.md)
-- [07 Why Did the Tower of Babel Fail?](agent-时代的人月神话-en/07-why-did-the-tower-of-babel-fail.md)
-- [08 Calling the Shot](agent-时代的人月神话-en/08-calling-the-shot.md)
-- [09 Ten Pounds in a Five-Pound Sack](agent-时代的人月神话-en/09-ten-pounds-in-a-five-pound-sack.md)
-- [10 The Documentary Hypothesis](agent-时代的人月神话-en/10-the-documentary-hypothesis.md)
-- [11 Plan to Throw One Away](agent-时代的人月神话-en/11-plan-to-throw-one-away.md)
-- [12 Sharp Tools](agent-时代的人月神话-en/12-sharp-tools.md)
-- [13 The Whole and the Parts](agent-时代的人月神话-en/13-the-whole-and-the-parts.md)
-- [14 Hatching a Catastrophe](agent-时代的人月神话-en/14-hatching-a-catastrophe.md)
-- [15 The Other Face](agent-时代的人月神话-en/15-the-other-face.md)
-- [16 No Silver Bullet](agent-时代的人月神话-en/16-no-silver-bullet.md)
-- [17 "No Silver Bullet" Refired](agent-时代的人月神话-en/17-no-silver-bullet-refired.md)
-- [18 The Distribution of the Death List](agent-时代的人月神话-en/18-the-distribution-of-the-death-list.md)
+- [00 Preface](agent-era-mythical-man-month/00-preface.md)
+- [01 The Tar Pit](agent-era-mythical-man-month/01-the-tar-pit.md)
+- [02 The Mythical Man-Month](agent-era-mythical-man-month/02-the-mythical-man-month.md)
+- [03 The Surgical Team](agent-era-mythical-man-month/03-the-surgical-team.md)
+- [04 Aristocracy, Democracy, and System Design](agent-era-mythical-man-month/04-aristocracy-democracy-and-system-design.md)
+- [05 The Second-System Effect](agent-era-mythical-man-month/05-the-second-system-effect.md)
+- [06 Passing the Word](agent-era-mythical-man-month/06-passing-the-word.md)
+- [07 Why Did the Tower of Babel Fail?](agent-era-mythical-man-month/07-why-did-the-tower-of-babel-fail.md)
+- [08 Calling the Shot](agent-era-mythical-man-month/08-calling-the-shot.md)
+- [09 Ten Pounds in a Five-Pound Sack](agent-era-mythical-man-month/09-ten-pounds-in-a-five-pound-sack.md)
+- [10 The Documentary Hypothesis](agent-era-mythical-man-month/10-the-documentary-hypothesis.md)
+- [11 Plan to Throw One Away](agent-era-mythical-man-month/11-plan-to-throw-one-away.md)
+- [12 Sharp Tools](agent-era-mythical-man-month/12-sharp-tools.md)
+- [13 The Whole and the Parts](agent-era-mythical-man-month/13-the-whole-and-the-parts.md)
+- [14 Hatching a Catastrophe](agent-era-mythical-man-month/14-hatching-a-catastrophe.md)
+- [15 The Other Face](agent-era-mythical-man-month/15-the-other-face.md)
+- [16 No Silver Bullet](agent-era-mythical-man-month/16-no-silver-bullet.md)
+- [17 "No Silver Bullet" Refired](agent-era-mythical-man-month/17-no-silver-bullet-refired.md)
+- [18 The Distribution of the Death List](agent-era-mythical-man-month/18-the-distribution-of-the-death-list.md)
 
 ## About Brooks's original
 
@@ -58,4 +58,4 @@ Opus 4.8 is not included in the acknowledgments. It cannot recognize a harness-i
 
 ## License
 
-The main text of this project (the `agent-时代的人月神话/`, `agent-时代的人月神话-en/`, and `agent時代の人月の神話/` directories) is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): attribution, non-commercial, share-alike reproduction, translation, and derivative works are permitted.
+The main text of this project (the `agent-时代的人月神话/`, `agent-era-mythical-man-month/`, and `agent時代の人月の神話/` directories) is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): attribution, non-commercial, share-alike reproduction, translation, and derivative works are permitted.
