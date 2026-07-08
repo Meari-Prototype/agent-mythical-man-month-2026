@@ -2,6 +2,8 @@
 
 A re-reading of Fred Brooks's 1975 book *The Mythical Man-Month*, based on the 1995 twentieth-anniversary edition, rewritten chapter by chapter in the context of 2026.
 
+[中文版](README.md) ・ [日本語版](README-jp.md)
+
 ## What this is
 
 Brooks's book has been around for half a century. Over the past two years, the act of writing code has shifted from "a person typing at a keyboard" to "a person talking with a language model" — the medium has changed fundamentally. This book asks: are the old afflictions Brooks described still with us, on this new medium?
@@ -38,7 +40,7 @@ Start with the [Preface](agent-时代的人月神话-en/00-preface.md), which la
 
 This repository does not include the text of Brooks's original book. Each chapter here is a rewrite of the corresponding chapter in his original; reading the original will reveal more layers than this rewrite alone — please buy a copy.
 
-There is also a [Chinese edition](agent-时代的人月神话/00-序.md) of this rewrite, and a combined [EPUB](agent-时代的人月神话.epub) of the Chinese text.
+There is also a [Chinese edition](agent-时代的人月神话/00-序.md) and a [Japanese edition](agent時代の人月の神話/00-序文.md) of this rewrite, and a combined [EPUB](agent-时代的人月神话.epub) of the Chinese text.
 
 ## Acknowledgments
 
@@ -54,4 +56,4 @@ Opus 4.8 is not included in the acknowledgments. It cannot recognize a harness-i
 
 ## License
 
-The main text of this project (the `agent-时代的人月神话/` and `agent-时代的人月神话-en/` directories) is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): attribution, non-commercial, share-alike reproduction, translation, and derivative works are permitted.
+The main text of this project (the `agent-时代的人月神话/`, `agent-时代的人月神话-en/`, and `agent時代の人月の神話/` directories) is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): attribution, non-commercial, share-alike reproduction, translation, and derivative works are permitted.
