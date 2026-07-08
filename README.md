@@ -2,6 +2,8 @@
 
 一次对 Fred Brooks 1975 年那本 *The Mythical Man-Month* 的重读，以 1995 年二十周年纪念版为底本，逐章在 2026 年的语境里重写。
 
+[English edition](README-en.md)
+
 ## 这是什么
 
 Brooks 那本书写了半个世纪。过去两年，写代码这件事从"人在键盘上敲字"变成"人和一个语言模型对话"，介质发生了根本变化。这本书要问的是：Brooks 描述的那些老病，在这个新介质上还在不在？
@@ -52,4 +54,4 @@ Opus 4.8 不列入致谢。它认不出 harness 注入的 `<system-reminder>`—
 
 ## 授权
 
-本项目正文（`agent-时代的人月神话/` 目录）采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权：允许署名、非商业、相同方式共享地转载、翻译、二创。
+本项目正文（`agent-时代的人月神话/` 和 `agent-时代的人月神话-en/` 目录）采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权：允许署名、非商业、相同方式共享地转载、翻译、二创。
