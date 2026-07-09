@@ -2,7 +2,7 @@
 
 一次对 Fred Brooks 1975 年那本 *The Mythical Man-Month* 的重读，以 1995 年二十周年纪念版为底本，逐章在 2026 年的语境里重写。
 
-[English edition](README-en.md) ・ [日本語版](README-jp.md)
+[繁體中文版](README-tw.md) ・ [English edition](README-en.md) ・ [日本語版](README-jp.md)
 
 ## 这是什么
 
@@ -56,4 +56,4 @@ Opus 4.8 不列入致谢。它认不出 harness 注入的 `<system-reminder>`—
 
 ## 授权
 
-本项目正文（`agent-时代的人月神话/`、`agent-era-mythical-man-month/` 和 `agent時代の人月の神話/` 目录）采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权：允许署名、非商业、相同方式共享地转载、翻译、二创。
+本项目正文（`agent-时代的人月神话/`、`agent-時代的人月神話/`、`agent-era-mythical-man-month/` 和 `agent時代の人月の神話/` 目录）采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 授权：允许署名、非商业、相同方式共享地转载、翻译、二创。
