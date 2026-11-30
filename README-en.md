@@ -2,6 +2,8 @@
 
 A chapter-by-chapter rewrite of Fred Brooks's 1975 *The Mythical Man-Month* (based on the 1995 Anniversary Edition), transposed into the software engineering context of 2026.
 
+The current version is **1.1**.
+
 [中文版](README.md) ・ [日本語版](README-jp.md)
 
 ## Overview
@@ -47,6 +49,8 @@ Fable 5 produced the initial drafts for each chapter, mapping Brooks's structure
 Opus 4.7 assisted with revising all eighteen chapters, resolving inconsistencies, aligning terminology, and unifying formatting.
 
 Sonnet 5 translated and proofread the English and Japanese editions.
+
+Gemini 4 Neon helped trim most of the Claudelish in version 1.1, making the book easier to read.
 
 One author holding intent alongside multiple agents: the writing of this book is itself an instance of its argument.
 
